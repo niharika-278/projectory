@@ -1,0 +1,73 @@
+# =============================================================================
+# Projectory — root .gitignore
+# Applies to both the Express backend and the Vite/React frontend.
+# Configuration templates, source code, migrations and seed data are kept.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Dependencies (npm installs in backend/ and frontend/)
+# -----------------------------------------------------------------------------
+node_modules/
+**/node_modules/
+
+# -----------------------------------------------------------------------------
+# Secrets and local environment configuration
+# Keep *.env.example templates; never commit a real .env file.
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!*.env.example
+
+# -----------------------------------------------------------------------------
+# Logs
+# -----------------------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+*.db
+*.sqlite
+*.sqlite3
+
+
+dist/
+dist-ssr/
+build/
+.vite/
+.cache/
+.parcel-cache/
+coverage/
+*.tsbuildinfo
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+diagsnew.docx
